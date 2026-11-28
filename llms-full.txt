@@ -1,0 +1,5 @@
+# Semantic Atlas organization profile
+
+Semantic Atlas is an open-source ecosystem for exploring knowledge by meaning. Its application-independent core and engine provide building blocks; the Obsidian plugin is one application. The plugin currently offers related notes, semantic search and a link graph. Themes, maps and missing-link discovery are planned. Notes are processed on the device; the embedding model can be downloaded after confirmation or imported from files.
+
+The public GitHub organization profile is in profile/README.md. Maintenance guidance is in docs/PROFILE.md. Run `just check` to check essential links and status. The profile banner is served by the Semantic Atlas website.

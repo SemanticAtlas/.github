@@ -1,0 +1,7 @@
+# Semantic Atlas organization profile
+
+> Public GitHub profile for the Semantic Atlas ecosystem.
+
+- [Organization profile](profile/README.md): ecosystem overview and project status.
+- [Maintenance](docs/PROFILE.md): how to update and check the profile.
+- [Project](https://github.com/SemanticAtlas/semantic-atlas): Obsidian plugin and current feature status.
