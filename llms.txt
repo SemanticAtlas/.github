@@ -4,4 +4,5 @@
 
 - [Organization profile](profile/README.md): ecosystem overview and project status.
 - [Maintenance](docs/PROFILE.md): how to update and check the profile.
-- [Project](https://github.com/SemanticAtlas/semantic-atlas): Obsidian plugin and current feature status.
+- [Projects](https://semanticatlas.github.io/#ecosystem): applications, models, widget and shared libraries.
+- [Obsidian plugin](https://github.com/SemanticAtlas/semantic-atlas-obsidian): current feature status.
