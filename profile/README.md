@@ -9,6 +9,7 @@ Semantic Atlas is an open-source ecosystem for semantic search, knowledge graphs
 ## Explore the ecosystem
 
 - [Semantic Atlas for Obsidian](https://github.com/SemanticAtlas/semantic-atlas-obsidian) — semantic search, related notes, graphs and maps for an Obsidian vault.
+- [Semantic Atlas MCP](https://github.com/SemanticAtlas/semantic-atlas-mcp) — optional desktop companion for local MCP clients, scoped note access and human-reviewed edits.
 - [Semantic Atlas for Progressive Web Office](https://github.com/SemanticAtlas/semantic-atlas-pwo) — a semantic facade for PWO and other web applications, with re-exports of the shared components.
 - [Semantic Atlas web](https://github.com/SemanticAtlas/semantic-atlas-web) — reusable web components for semantic graphs and maps.
 - [Semantic Atlas core](https://github.com/SemanticAtlas/semantic-atlas-core) — application-independent indexing, search, analysis and views.

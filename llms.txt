@@ -6,3 +6,4 @@
 - [Maintenance](docs/PROFILE.md): how to update and check the profile.
 - [Projects](https://semanticatlas.github.io/#ecosystem): applications, models, widget and shared libraries.
 - [Obsidian plugin](https://github.com/SemanticAtlas/semantic-atlas-obsidian): current feature status.
+- [Semantic Atlas MCP](https://github.com/SemanticAtlas/semantic-atlas-mcp): optional desktop companion for local MCP clients and reviewed note edits.

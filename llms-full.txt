@@ -1,5 +1,7 @@
 # Semantic Atlas organization profile
 
-Semantic Atlas is an open-source ecosystem for semantic search, knowledge graphs, embedding models and interactive exploration across applications. Its projects include an Obsidian plugin, PWO facade and web components, core, Rust/WebAssembly engine, model assets, Orbit Gizmo, demo vault and website. The web repository is currently empty pending extraction from PWO. The plugin is in development and not yet published in the Obsidian community directory; notes are processed locally by default and optional language-model requests are confirmed.
+Semantic Atlas is an open-source ecosystem for semantic search, knowledge graphs, embedding models and interactive exploration across applications. Its projects include an Obsidian plugin, an optional desktop MCP companion, PWO facade and web components, core, Rust/WebAssembly engine, model assets, Orbit Gizmo, demo vault and website. The plugin is in development and not yet published in the Obsidian community directory; notes are processed locally by default and optional language-model requests are confirmed.
 
 The public GitHub organization profile is in profile/README.md. Maintenance guidance is in docs/PROFILE.md. Run `just check` to check essential links and status. The profile banner is served by the Semantic Atlas website.
+
+Semantic Atlas MCP is a separate desktop companion. Its local server starts stopped and defaults to read-only access; note edits require human approval. Connected clients may transmit retrieved notes to their configured AI providers.
